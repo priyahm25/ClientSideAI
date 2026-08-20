@@ -1,0 +1,13 @@
+pandas
+numpy
+joblib
+lightgbm
+scikit-learn
+openpyxl
+xlrd
+oletools
+lxml
+beautifulsoup4
+Pillow
+PyPDF2
+pdfplumber
